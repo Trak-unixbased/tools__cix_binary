@@ -33,10 +33,13 @@ Il est conçu pour valider le bon fonctionnement des périphériques bas niveau 
 │       ├── pmtool                  # Outil de gestion de l'alimentation
 │       ├── spidev_fdx, spidev_test # Outils de test bus SPI
 
-## 📂 Licence et Contribution
+
 
 ---
 
+## 📂 Licence et Contribution
+
+```text
 ### 🔍 Résumé de l'analyse effectuée pour rédiger ce README :
 1. **Exploration de l'arborescence** : Identification des 3 piliers du dépôt (`fct_test`, `images`, `misc/usr/share/cix/bin`).
 2. **Analyse du contenu** : Les fichiers `i2cdetect`, `spidev_test`, etc., sont des binaires ELF pré-compilés (taille de 14 Ko à 594 Ko), tandis que les fichiers `.sh` sont des scripts de validation fonctionnelle.
