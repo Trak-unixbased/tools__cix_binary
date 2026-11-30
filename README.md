@@ -32,5 +32,15 @@ Il est conçu pour valider le bon fonctionnement des périphériques bas niveau 
 │       ├── mtd_debug               # Outil de débogage mémoire flash (MTD)
 │       ├── pmtool                  # Outil de gestion de l'alimentation
 │       ├── spidev_fdx, spidev_test # Outils de test bus SPI
+
+# Licence et Contribution
+
+---
+
+### 🔍 Résumé de l'analyse effectuée pour rédiger ce README :
+1. **Exploration de l'arborescence** : Identification des 3 piliers du dépôt (`fct_test`, `images`, `misc/usr/share/cix/bin`).
+2. **Analyse du contenu** : Les fichiers `i2cdetect`, `spidev_test`, etc., sont des binaires ELF pré-compilés (taille de 14 Ko à 594 Ko), tandis que les fichiers `.sh` sont des scripts de validation fonctionnelle.
+3. **Analyse des scripts** : L'examen de `gpu_sanity.sh` a révélé les dépendances exactes (`bash`, `awk`, `grep`, `insmod`) et les modules noyau attendus (`mali_kbase.ko`, `memory_group_manager.ko`), confirmant qu'il s'agit d'une plateforme embarquée avec un GPU ARM Mali.
+4. **Contexte de la branche** : Le nom de la branche `cix_p1_k6.6_master` a été utilisé pour spécifier la version du noyau Linux (6.6) et le nom de la plateforme (CIX P1).
 │       ├── uart_test               # Outil de test port série UART
 │       └── vermagic                # Outil de vérification de version du noyau
