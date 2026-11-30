@@ -33,7 +33,7 @@ Il est conçu pour valider le bon fonctionnement des périphériques bas niveau 
 │       ├── pmtool                  # Outil de gestion de l'alimentation
 │       ├── spidev_fdx, spidev_test # Outils de test bus SPI
 
-# Licence et Contribution
+## 📂 Licence et Contribution
 
 ---
 
